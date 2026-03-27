@@ -1,0 +1,32 @@
+{
+  "name": "taskmaster-api",
+  "version": "1.0.0",
+  "description": "TaskMaster backend API for Productivity Inc. built with Node.js, Express, MongoDB, Mongoose, JWT, and bcrypt.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongoose",
+    "mongodb",
+    "jwt",
+    "bcrypt",
+    "task-management",
+    "rest-api"
+  ],
+  "author": "RICHARD Essilfie — DevOps Engineer",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
